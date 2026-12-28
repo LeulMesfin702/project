@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-container": "#1c2028", "on-tertiary": "#003824", "primary": "#c0c1ff", "secondary-fixed-dim": "#7bd0ff", "surface-dim": "#0f131c", "primary-fixed": "#e1e0ff", "tertiary-container": "#00885d", "on-error": "#690005", "surface": "#0f131c", "outline-variant": "#464554", "error-container": "#93000a", "surface-tint": "#c0c1ff", "inverse-primary": "#494bd6", "tertiary": "#4edea3", "error": "#ffb4ab", "on-tertiary-container": "#000703", "outline": "#908fa0", "on-surface-variant": "#c7c4d7", "secondary-container": "#00a6e0", "on-surface": "#dfe2ee", "surface-container-high": "#262a33", "primary-fixed-dim": "#c0c1ff", "primary-container": "#8083ff", "background": "#0f131c", "on-tertiary-fixed-variant": "#005236", "surface-bright": "#353942", "on-secondary": "#00354a", "inverse-surface": "#dfe2ee", "surface-variant": "#31353e", "on-primary-fixed-variant": "#2f2ebe", "on-background": "#dfe2ee", "surface-container-low": "#181c24", "on-tertiary-fixed": "#002113", "on-primary": "#1000a9", "surface-container-highest": "#31353e", "on-primary-fixed": "#07006c", "on-secondary-fixed": "#001e2c", "on-secondary-fixed-variant": "#004c69", "on-primary-container": "#0d0096", "on-secondary-container": "#00374d", "inverse-on-surface": "#2c3039", "tertiary-fixed-dim": "#4edea3", "surface-container-lowest": "#0a0e16", "on-error-container": "#ffdad6", "secondary-fixed": "#c4e7ff", "tertiary-fixed": "#6ffbbe", "secondary": "#7bd0ff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter-desktop": "1.5rem", "space-sm": "0.5rem", "space-xl": "2rem", "margin": "1rem", "space-lg": "1.25rem", "space-md": "0.75rem", "margin-desktop": "3rem", "gutter": "0.75rem", "margin-tablet": "2rem", "space-xs": "0.25rem" }, fontFamily: { "grid-pencil": ["JetBrains Mono"], "timer-display": ["JetBrains Mono"], "display-xl": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "grid-numeral-md": ["JetBrains Mono"], "headline-lg": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "grid-numeral-lg": ["JetBrains Mono"], "label-md": ["Plus Jakarta Sans"] }, fontSize: { "grid-pencil": ["10px", { lineHeight: "10px", letterSpacing: "0em", fontWeight: "400" }], "timer-display": ["14px", { lineHeight: "18px", letterSpacing: "0.05em", fontWeight: "500" }], "display-xl": ["40px", { lineHeight: "48px", letterSpacing: "-0.02em", fontWeight: "700" }], "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "0em", fontWeight: "400" }], "body-md": ["14px", { lineHeight: "20px", letterSpacing: "0em", fontWeight: "400" }], "headline-md": ["22px", { lineHeight: "28px", letterSpacing: "-0.01em", fontWeight: "600" }], "grid-numeral-md": ["22px", { lineHeight: "26px", letterSpacing: "0em", fontWeight: "500" }], "headline-lg": ["30px", { lineHeight: "38px", letterSpacing: "-0.015em", fontWeight: "600" }], "label-lg": ["14px", { lineHeight: "18px", letterSpacing: "0.01em", fontWeight: "600" }], "grid-numeral-lg": ["28px", { lineHeight: "32px", letterSpacing: "0em", fontWeight: "500" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.02em", fontWeight: "500" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#0f131c;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col"><div class="flex justify-between items-center px-margin pt-space-xs text-on-surface-variant font-timer-display text-timer-display"><span class="tracking-wider">09:41</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[16px]">wifi</span><span class="material-symbols-outlined text-[16px]">battery_full</span></div></div><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-md"><img alt="Aether Sudoku Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1XjwxFz7t7Z2DKfrMjeu6luEgA6844YACd9PGp8znAyFha50sRnuUT5HmSWI518nhHkzTFqD3hUNdiBbb-FIvHq5IUnOaIRt5TRicHk5kS3eCrd0aH1cRHBmIVY9wfdK97lS6qHPsrFz1PDCI_xEWzM394MJXz0iny2hhpYg10zgUW9tzJMZlgR0XnLLxrH3w5J5o4-dLtu5EX_pdAyF_mdhxieUyp5hV7HCAw4Cdk"/><div class="flex flex-col"><span class="font-headline-md text-headline-md tracking-tight text-on-surface leading-tight">Aether Sudoku</span><span class="font-label-md text-label-md text-on-surface-variant leading-tight">Stats</span></div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface flex-1"><div class="flex flex-col w-full px-margin pb-space-xl gap-space-lg text-on-surface">
+<!-- Overview Summary Bento -->
+<section class="flex flex-col gap-space-sm pt-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant">Cognitive Ledger</span>
+<div class="flex items-center gap-space-xs px-space-sm py-0.5 rounded-full bg-surface-container text-tertiary">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-timer-display text-timer-display text-[11px] leading-tight">SYMMETRY LEVEL 8</span>
+</div>
+</div>
+<!-- 2x2 Bento Matrix -->
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Games Played Card -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-md text-label-md">Games Played</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">grid_goldenratio</span>
+</div>
+<span class="font-headline-lg text-headline-lg font-grid-numeral-lg text-on-surface leading-tight">142</span>
+<span class="font-label-md text-label-md text-on-surface-variant mt-1">134 solved</span>
+</div>
+<!-- Win Rate Card -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-md text-label-md">Win Rate</span>
+<span class="material-symbols-outlined text-[18px] text-primary">percent</span>
+</div>
+<div class="flex items-baseline gap-1 leading-tight">
+<span class="font-headline-lg text-headline-lg font-grid-numeral-lg text-primary leading-tight">94.8</span>
+<span class="font-body-md text-body-md text-primary font-semibold">%</span>
+</div>
+<span class="font-label-md text-label-md text-tertiary mt-1">+2.4% vs last mo</span>
+</div>
+<!-- Current Streak Card -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-low shadow-sm relative overflow-hidden">
+<div class="absolute -right-3 -bottom-3 w-16 h-16 rounded-full bg-secondary-container/10 blur-xl pointer-events-none"></div>
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-md text-label-md">Current Streak</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">local_fire_department</span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-grid-numeral-lg text-secondary leading-tight">14</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Days</span>
+</div>
+<span class="font-label-md text-label-md text-secondary mt-1">Active run</span>
+</div>
+<!-- Best Streak Card -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-low shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-md text-label-md">Best Streak</span>
+<span class="material-symbols-outlined text-[18px] text-tertiary">workspace_premium</span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-grid-numeral-lg text-on-surface leading-tight">28</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Days</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant mt-1">Personal record</span>
+</div>
+</div>
+</section>
+<!-- Daily Journey Heatmap / Calendar -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md tracking-tight text-on-surface">Daily Journey</span>
+<span class="font-label-md text-label-md text-on-surface-variant">October 2024</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button aria-label="Previous month" class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button aria-label="Next month" class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Calendar Container -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm shadow-sm">
+<!-- Weekday Labels -->
+<div class="grid grid-cols-7 text-center font-timer-display text-timer-display text-on-surface-variant text-[11px] mb-1">
+<span>MO</span>
+<span>TU</span>
+<span>WE</span>
+<span>TH</span>
+<span>FR</span>
+<span class="text-secondary">SA</span>
+<span class="text-secondary">SU</span>
+</div>
+<!-- Month Grid 7x4 / 7x5 -->
+<div class="grid grid-cols-7 gap-1.5 font-grid-numeral-md text-center text-body-md select-none">
+<!-- Oct 1 - 6 (Completed) -->
+<div class="aspect-square rounded-lg bg-surface-container flex flex-col items-center justify-center relative">
+<span class="text-on-surface-variant text-[13px]">1</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container flex flex-col items-center justify-center relative">
+<span class="text-on-surface-variant text-[13px]">2</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container flex flex-col items-center justify-center relative">
+<span class="text-on-surface-variant text-[13px]">3</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container flex flex-col items-center justify-center relative">
+<span class="text-on-surface-variant text-[13px]">4</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+</div>
+<div class="aspect-square rounded-lg bg-secondary/15 text-secondary flex flex-col items-center justify-center relative">
+<span class="font-semibold text-[13px]">5</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+</div>
+<!-- Weekend 6 Special Gold Crown -->
+<div class="aspect-square rounded-lg bg-surface-container-high flex flex-col items-center justify-center relative">
+<span class="material-symbols-outlined text-[13px] text-tertiary leading-none mb-0.5" style="font-variation-settings: 'FILL' 1;">crown</span>
+<span class="text-on-surface font-semibold text-[12px] leading-none">6</span>
+</div>
+<!-- Weekend 7 Special Gold Crown -->
+<div class="aspect-square rounded-lg bg-surface-container-high flex flex-col items-center justify-center relative">
+<span class="material-symbols-outlined text-[13px] text-tertiary leading-none mb-0.5" style="font-variation-settings: 'FILL' 1;">crown</span>
+<span class="text-on-surface font-semibold text-[12px] leading-none">7</span>
+</div>
+<!-- Oct 8 - 14 -->
+<div class="aspect-square rounded-lg bg-surface-container flex flex-col items-center justify-center relative">
+<span class="text-on-surface-variant text-[13px]">8</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container flex flex-col items-center justify-center relative">
+<span class="text-on-surface-variant text-[13px]">9</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container flex flex-col items-center justify-center relative">
+<span class="text-on-surface-variant text-[13px]">10</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container flex flex-col items-center justify-center relative">
+<span class="text-on-surface-variant text-[13px]">11</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container flex flex-col items-center justify-center relative">
+<span class="text-on-surface-variant text-[13px]">12</span>
+<span class="w-1 h-1 rounded-full bg-secondary"></span>
+</div>
+<!-- Weekend 13 Special Gold Crown -->
+<div class="aspect-square rounded-lg bg-surface-container-high flex flex-col items-center justify-center relative">
+<span class="material-symbols-outlined text-[13px] text-tertiary leading-none mb-0.5" style="font-variation-settings: 'FILL' 1;">crown</span>
+<span class="text-on-surface font-semibold text-[12px] leading-none">13</span>
+</div>
+<!-- Oct 14: TODAY'S CHALLENGE ACTIVE -->
+<div class="aspect-square rounded-lg bg-primary-container text-on-primary-container flex flex-col items-center justify-center relative shadow-sm transition-transform active:scale-95">
+<span class="font-headline-md text-[13px] font-bold">14</span>
+<span class="w-1.5 h-1.5 rounded-full bg-on-primary-container animate-pulse"></span>
+</div>
+<!-- Oct 15 - 21 (Upcoming / Pending) -->
+<div class="aspect-square rounded-lg bg-surface-container/50 flex flex-col items-center justify-center text-on-surface-variant/40">
+<span class="text-[13px]">15</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/50 flex flex-col items-center justify-center text-on-surface-variant/40">
+<span class="text-[13px]">16</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/50 flex flex-col items-center justify-center text-on-surface-variant/40">
+<span class="text-[13px]">17</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/50 flex flex-col items-center justify-center text-on-surface-variant/40">
+<span class="text-[13px]">18</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/50 flex flex-col items-center justify-center text-on-surface-variant/40">
+<span class="text-[13px]">19</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/50 flex flex-col items-center justify-center text-on-surface-variant/40">
+<span class="text-[13px]">20</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/50 flex flex-col items-center justify-center text-on-surface-variant/40">
+<span class="text-[13px]">21</span>
+</div>
+<!-- Oct 22 - 28 -->
+<div class="aspect-square rounded-lg bg-surface-container/30 flex flex-col items-center justify-center text-on-surface-variant/30">
+<span class="text-[13px]">22</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/30 flex flex-col items-center justify-center text-on-surface-variant/30">
+<span class="text-[13px]">23</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/30 flex flex-col items-center justify-center text-on-surface-variant/30">
+<span class="text-[13px]">24</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/30 flex flex-col items-center justify-center text-on-surface-variant/30">
+<span class="text-[13px]">25</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/30 flex flex-col items-center justify-center text-on-surface-variant/30">
+<span class="text-[13px]">26</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/30 flex flex-col items-center justify-center text-on-surface-variant/30">
+<span class="text-[13px]">27</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/30 flex flex-col items-center justify-center text-on-surface-variant/30">
+<span class="text-[13px]">28</span>
+</div>
+<!-- Oct 29 - 31 -->
+<div class="aspect-square rounded-lg bg-surface-container/30 flex flex-col items-center justify-center text-on-surface-variant/30">
+<span class="text-[13px]">29</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/30 flex flex-col items-center justify-center text-on-surface-variant/30">
+<span class="text-[13px]">30</span>
+</div>
+<div class="aspect-square rounded-lg bg-surface-container/30 flex flex-col items-center justify-center text-on-surface-variant/30">
+<span class="text-[13px]">31</span>
+</div>
+<div class="aspect-square"></div>
+<div class="aspect-square"></div>
+<div class="aspect-square"></div>
+<div class="aspect-square"></div>
+</div>
+<!-- Micro Legend -->
+<div class="flex items-center justify-between pt-space-xs text-on-surface-variant font-label-md text-label-md">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Completed</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[14px] text-tertiary" style="font-variation-settings: 'FILL' 1;">crown</span>
+<span>Weekend Master</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="text-on-surface font-medium">Today</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Difficulty Performance Breakdown -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md tracking-tight text-on-surface">Tier Performance</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Personal Records</span>
+</div>
+<!-- Filter Pills (Scrollable Thumb Bar) -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 no-scrollbar" id="difficulty-tabs">
+<button class="tier-pill px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant whitespace-nowrap transition-all active:scale-95" data-tier="all">All</button>
+<button class="tier-pill px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant whitespace-nowrap transition-all active:scale-95" data-tier="beginner">Beginner</button>
+<button class="tier-pill px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant whitespace-nowrap transition-all active:scale-95" data-tier="medium">Medium</button>
+<button class="tier-pill px-space-md py-1.5 rounded-full font-label-md text-label-md bg-primary text-on-primary font-semibold whitespace-nowrap transition-all active:scale-95 shadow-sm" data-tier="hard">Hard</button>
+<button class="tier-pill px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant whitespace-nowrap transition-all active:scale-95" data-tier="expert">Expert</button>
+<button class="tier-pill px-space-md py-1.5 rounded-full font-label-md text-label-md bg-surface-container text-on-surface-variant whitespace-nowrap transition-all active:scale-95" data-tier="master">Master</button>
+</div>
+<!-- Active Tier Performance Details Card -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-md shadow-sm">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold" id="tier-title">Hard Mode Metrics</span>
+</div>
+<span class="font-timer-display text-timer-display text-on-surface-variant text-[11px]">54 PUZZLES</span>
+</div>
+<!-- Performance Grid -->
+<div class="grid grid-cols-2 gap-space-md">
+<!-- Puzzles Completed -->
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface-variant">Completed</span>
+<span class="font-headline-md text-headline-md font-grid-numeral-md text-on-surface" id="tier-completed">54</span>
+<span class="font-label-md text-label-md text-tertiary">91.5% clearance</span>
+</div>
+<!-- Best Time -->
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface-variant">Best Time</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">bolt</span>
+<span class="font-headline-md text-headline-md font-timer-display text-tertiary" id="tier-best">06:42</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Top 4% worldwide</span>
+</div>
+<!-- Average Time -->
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface-variant">Average Time</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">schedule</span>
+<span class="font-headline-md text-headline-md font-timer-display text-on-surface" id="tier-avg">11:18</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">Median solving pace</span>
+</div>
+<!-- No-Hint Rate -->
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface-variant">No-Hint Rate</span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">lightbulb</span>
+<span class="font-headline-md text-headline-md font-grid-numeral-md text-primary" id="tier-nohint">88.9%</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">48 pure solutions</span>
+</div>
+</div>
+<!-- Distribution Mini Spark Bar -->
+<div class="flex flex-col gap-1.5 pt-space-xs">
+<div class="flex justify-between font-label-md text-label-md text-on-surface-variant">
+<span>Solving Velocity Index</span>
+<span class="font-timer-display text-timer-display text-on-surface text-[11px]">88/100 SPEED</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container overflow-hidden flex">
+<div class="h-full bg-tertiary w-3/4 rounded-full"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Achievement Badges Showcase -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-md text-headline-md tracking-tight text-on-surface">Achievements</span>
+<span class="font-timer-display text-timer-display text-secondary text-[12px] px-1.5 py-0.5 rounded-full bg-surface-container">2 / 4</span>
+</div>
+<span class="font-label-md text-label-md text-primary">View All</span>
+</div>
+<!-- Achievement List -->
+<div class="flex flex-col gap-space-xs">
+<!-- Badge 1: Speed Demon (Unlocked - Glowing Emerald) -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center justify-between shadow-sm relative overflow-hidden">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-tertiary-container flex items-center justify-center text-on-tertiary shadow-sm relative">
+<span class="material-symbols-outlined text-[24px]">electric_bolt</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Speed Demon</span>
+<span class="material-symbols-outlined text-[14px] text-tertiary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant text-[13px] leading-tight">Solve Hard puzzle under 7 minutes</span>
+<span class="font-timer-display text-timer-display text-tertiary text-[11px] mt-0.5">RECORD: 06:42</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-md text-label-md text-tertiary font-semibold uppercase">Unlocked</span>
+</div>
+</div>
+<!-- Badge 2: Pencil Purist (Unlocked) -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-secondary-container flex items-center justify-center text-on-secondary-container shadow-sm">
+<span class="material-symbols-outlined text-[24px]">edit_off</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Pencil Purist</span>
+<span class="material-symbols-outlined text-[14px] text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant text-[13px] leading-tight">Solve any Medium+ without notes</span>
+<span class="font-label-md text-label-md text-on-surface-variant text-[11px] mt-0.5">Completed 12 times</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-md text-label-md text-secondary font-semibold uppercase">Unlocked</span>
+</div>
+</div>
+<!-- Badge 3: Iron Streak (In Progress 14/30) -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-xs shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[24px]">calendar_month</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Iron Streak</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[13px] leading-tight">Complete 30 Daily Challenges</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-timer-display text-timer-display text-on-surface font-medium">14 / 30</span>
+<span class="font-label-md text-label-md text-on-surface-variant text-[11px]">46% Done</span>
+</div>
+</div>
+<!-- Progress track -->
+<div class="w-full h-1.5 rounded-full bg-surface-container mt-1 overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 46.6%;"></div>
+</div>
+</div>
+<!-- Badge 4: Grandmaster (Locked) -->
+<div class="p-space-md rounded-xl bg-surface-container-low/70 flex items-center justify-between shadow-sm opacity-60">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container-lowest flex items-center justify-center text-outline shadow-sm">
+<span class="material-symbols-outlined text-[22px]">lock</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface-variant font-semibold">Grandmaster</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[13px] leading-tight">Complete 10 Master puzzles</span>
+<span class="font-timer-display text-timer-display text-outline text-[11px] mt-0.5">PROGRESS: 2 / 10</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-md text-label-md text-outline font-semibold uppercase">Locked</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Export Data & Sync Status Footer -->
+<section class="flex flex-col gap-space-sm pt-space-xs">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm shadow-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-tertiary animate-pulse">cloud_done</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Cloud sync active • Last synced 2m ago</span>
+</div>
+<span class="font-timer-display text-timer-display text-[11px] text-on-surface-variant">ID: #409-AE</span>
+</div>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<button class="flex-1 py-2.5 px-space-md rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center gap-space-xs font-label-md text-label-md transition-all active:scale-95" id="export-btn">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+<span>Export Ledger (.JSON)</span>
+</button>
+<button aria-label="Force Sync" class="py-2.5 px-space-md rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center transition-all active:scale-95" id="sync-now-btn">
+<span class="material-symbols-outlined text-[16px] text-secondary">sync</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+<script>
+  (function() {
+    const tierData = {
+      all: {
+        title: 'Universal Aggregate',
+        completed: '142',
+        best: '03:12',
+        avg: '08:44',
+        nohint: '92.1%'
+      },
+      beginner: {
+        title: 'Beginner Mode Metrics',
+        completed: '32',
+        best: '01:45',
+        avg: '03:20',
+        nohint: '99.0%'
+      },
+      medium: {
+        title: 'Medium Mode Metrics',
+        completed: '46',
+        best: '03:55',
+        avg: '06:12',
+        nohint: '95.6%'
+      },
+      hard: {
+        title: 'Hard Mode Metrics',
+        completed: '54',
+        best: '06:42',
+        avg: '11:18',
+        nohint: '88.9%'
+      },
+      expert: {
+        title: 'Expert Mode Metrics',
+        completed: '8',
+        best: '13:04',
+        avg: '17:40',
+        nohint: '75.0%'
+      },
+      master: {
+        title: 'Master Mode Metrics',
+        completed: '2',
+        best: '22:15',
+        avg: '26:50',
+        nohint: '50.0%'
+      }
+    };
+
+    const pills = document.querySelectorAll('.tier-pill');
+    const titleEl = document.getElementById('tier-title');
+    const completedEl = document.getElementById('tier-completed');
+    const bestEl = document.getElementById('tier-best');
+    const avgEl = document.getElementById('tier-avg');
+    const nohintEl = document.getElementById('tier-nohint');
+
+    pills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        pills.forEach(p => {
+          p.classList.remove('bg-primary', 'text-on-primary', 'font-semibold', 'shadow-sm');
+          p.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        pill.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        pill.classList.add('bg-primary', 'text-on-primary', 'font-semibold', 'shadow-sm');
+
+        const tierKey = pill.getAttribute('data-tier');
+        const data = tierData[tierKey] || tierData.hard;
+
+        if (titleEl) titleEl.textContent = data.title;
+        if (completedEl) completedEl.textContent = data.completed;
+        if (bestEl) bestEl.textContent = data.best;
+        if (avgEl) avgEl.textContent = data.avg;
+        if (nohintEl) nohintEl.textContent = data.nohint;
+      });
+    });
+
+    const syncBtn = document.getElementById('sync-now-btn');
+    if (syncBtn) {
+      syncBtn.addEventListener('click', () => {
+        const icon = syncBtn.querySelector('.material-symbols-outlined');
+        if (icon) {
+          icon.classList.add('animate-spin');
+          setTimeout(() => {
+            icon.classList.remove('animate-spin');
+          }, 1000);
+        }
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/80 backdrop-blur-xl shadow-[0_-1px_12px_rgba(0,0,0,0.06)]" data-active-classes="text-secondary bg-surface-container-high/60 shadow-[0_0_12px_rgba(123,208,255,0.25)]"><div class="flex justify-around items-center h-16 px-space-sm"><a class="flex flex-col items-center justify-center gap-space-xs min-w-[56px] min-h-[44px] px-space-sm py-space-xs rounded-xl text-on-surface-variant transition-all duration-200 hover:text-on-surface" data-path="play" href="#"><span class="material-symbols-outlined text-[22px]">grid_view</span><span class="font-label-md text-label-md">Play</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[56px] min-h-[44px] px-space-sm py-space-xs rounded-xl text-on-surface-variant transition-all duration-200 hover:text-on-surface" data-path="daily" href="#"><span class="material-symbols-outlined text-[22px]">calendar_today</span><span class="font-label-md text-label-md">Daily</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs min-w-[56px] min-h-[44px] px-space-sm py-space-xs rounded-xl transition-all duration-200 text-secondary bg-surface-container-high/60 shadow-[0_0_12px_rgba(123,208,255,0.25)]" data-path="stats" href="#"><span class="material-symbols-outlined text-[22px]">bar_chart</span><span class="font-label-md text-label-md">Stats</span></a><a class="flex flex-col items-center justify-center gap-space-xs min-w-[56px] min-h-[44px] px-space-sm py-space-xs rounded-xl text-on-surface-variant transition-all duration-200 hover:text-on-surface" data-path="settings" href="#"><span class="material-symbols-outlined text-[22px]">settings</span><span class="font-label-md text-label-md">Settings</span></a></div></nav></body></html>
